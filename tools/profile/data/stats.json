@@ -31,9 +31,9 @@
   },
   "languages": {
     "JavaScript": 16592,
-    "TypeScript": 13027,
+    "TypeScript": 13082,
     "PHP": 11188,
-    "Python": 9617,
+    "Python": 9626,
     "Dart": 4447,
     "Jupyter Notebook": 3920,
     "PowerShell": 1336,
@@ -58,10 +58,10 @@
     "Mako": 25
   },
   "year": 2026,
-  "contributions_year": 6404,
-  "contributions_all": 9377,
-  "commits_all": 9057,
+  "contributions_year": 6411,
+  "contributions_all": 9384,
+  "commits_all": 9064,
   "streak_current": 8,
   "streak_longest": 24,
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
