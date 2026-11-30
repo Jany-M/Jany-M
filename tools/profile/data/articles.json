@@ -1,5 +1,11 @@
 [
   {
+    "published_at": "2026-11-30T16:41:49",
+    "title": "Your Vibe Coded App Works. Is It Ready to Launch?",
+    "url": "https://www.shambix.com/vibe-coded-app-ready-to-launch/",
+    "category": "Custom Development"
+  },
+  {
     "published_at": "2026-11-16T22:03:50",
     "title": "Parla: Free Meeting Notes for Windows & MacOs, with Local AI Transcription and Live Translation",
     "url": "https://www.shambix.com/parla-local-ai-meeting-notes-windows-macos/",
@@ -9,7 +15,7 @@
     "published_at": "2026-10-22T17:33:39",
     "title": "Critical PHP Vulnerabilities (CVE-2026-109618 and CVE-2026-109619): What to Do Right Now",
     "url": "https://www.shambix.com/php-critical-vulnerabilities-cve-2026-109618-cve-2026-109619/",
-    "category": "WordPress & WooCommerce"
+    "category": "Cybersecurity"
   },
   {
     "published_at": "2026-10-04T00:37:50",
@@ -22,11 +28,5 @@
     "title": "AI Agents for Business: Examples, Costs and How to Start a Pilot",
     "url": "https://www.shambix.com/ai-agents-for-business-guide/",
     "category": "AI - Artificial Intelligence"
-  },
-  {
-    "published_at": "2026-10-04T00:15:48",
-    "title": "How Much Does Custom App Development Cost? What Drives the Price",
-    "url": "https://www.shambix.com/custom-app-development-cost/",
-    "category": "Custom Development"
   }
 ]
