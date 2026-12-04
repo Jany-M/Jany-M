@@ -1,7 +1,7 @@
 {
   "created_at": "2013-05-07T14:11:45Z",
   "followers": 28,
-  "prs": 153,
+  "prs": 154,
   "prs_merged": 130,
   "stars": 59,
   "forks": 9,
@@ -31,9 +31,9 @@
   },
   "languages": {
     "JavaScript": 16725,
-    "TypeScript": 13160,
+    "TypeScript": 13167,
     "PHP": 11188,
-    "Python": 9763,
+    "Python": 9765,
     "Dart": 4447,
     "Jupyter Notebook": 3920,
     "PowerShell": 1336,
@@ -58,10 +58,10 @@
     "Mako": 25
   },
   "year": 2026,
-  "contributions_year": 6440,
-  "contributions_all": 9413,
-  "commits_all": 9093,
-  "streak_current": 3,
+  "contributions_year": 6444,
+  "contributions_all": 9417,
+  "commits_all": 9096,
+  "streak_current": 5,
   "streak_longest": 24,
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
