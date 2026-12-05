@@ -1,8 +1,8 @@
 {
   "created_at": "2013-05-07T14:11:45Z",
   "followers": 28,
-  "prs": 154,
-  "prs_merged": 130,
+  "prs": 155,
+  "prs_merged": 132,
   "stars": 59,
   "forks": 9,
   "repo_count": 61,
@@ -26,17 +26,16 @@
     "airflow-simulator": 11,
     "Jany-M": 3,
     "agent-spaghetti": 0,
-    "parla": 2,
-    "firenze-story": 0
+    "parla": 2
   },
   "languages": {
-    "JavaScript": 16725,
-    "TypeScript": 13167,
-    "PHP": 11188,
-    "Python": 9765,
+    "JavaScript": 16735,
+    "TypeScript": 13232,
+    "PHP": 11230,
+    "Python": 9786,
     "Dart": 4447,
     "Jupyter Notebook": 3920,
-    "PowerShell": 1336,
+    "PowerShell": 1344,
     "Java": 1250,
     "Objective-C": 927,
     "Rust": 580,
@@ -47,7 +46,7 @@
     "EJS": 328,
     "Objective-C++": 292,
     "Ruby": 286,
-    "PLpgSQL": 238,
+    "PLpgSQL": 240,
     "C#": 232,
     "Swift": 203,
     "Vue": 174,
@@ -58,10 +57,10 @@
     "Mako": 25
   },
   "year": 2026,
-  "contributions_year": 6444,
-  "contributions_all": 9417,
-  "commits_all": 9096,
-  "streak_current": 5,
+  "contributions_year": 6725,
+  "contributions_all": 9698,
+  "commits_all": 9376,
+  "streak_current": 14,
   "streak_longest": 24,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
