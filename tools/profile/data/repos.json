@@ -2,7 +2,7 @@
   {
     "name": null,
     "private": true,
-    "count": 3627
+    "count": 3625
   },
   {
     "name": null,
@@ -22,7 +22,7 @@
   {
     "name": null,
     "private": true,
-    "count": 119
+    "count": 120
   },
   {
     "name": null,
@@ -55,13 +55,13 @@
     "count": 46
   },
   {
-    "name": "Jany-M/discord-github-bot",
-    "private": false,
-    "count": 41
-  },
-  {
     "name": null,
     "private": true,
+    "count": 43
+  },
+  {
+    "name": "Jany-M/discord-github-bot",
+    "private": false,
     "count": 41
   },
   {
