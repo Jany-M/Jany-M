@@ -2,7 +2,7 @@
   "created_at": "2013-05-07T14:11:45Z",
   "followers": 28,
   "prs": 159,
-  "prs_merged": 135,
+  "prs_merged": 136,
   "stars": 61,
   "forks": 9,
   "repo_count": 63,
@@ -29,13 +29,13 @@
     "parla": 2
   },
   "languages": {
-    "JavaScript": 16776,
-    "TypeScript": 13290,
-    "PHP": 11267,
-    "Python": 9866,
+    "JavaScript": 16728,
+    "TypeScript": 13315,
+    "PHP": 11263,
+    "Python": 9900,
     "Dart": 4447,
     "Jupyter Notebook": 3920,
-    "PowerShell": 1343,
+    "PowerShell": 1349,
     "Java": 1250,
     "Objective-C": 927,
     "Rust": 580,
@@ -46,7 +46,7 @@
     "EJS": 328,
     "Objective-C++": 292,
     "Ruby": 286,
-    "PLpgSQL": 237,
+    "PLpgSQL": 242,
     "C#": 232,
     "Swift": 203,
     "Vue": 174,
@@ -58,10 +58,10 @@
     "Mako": 25
   },
   "year": 2026,
-  "contributions_year": 7008,
-  "contributions_all": 9981,
-  "commits_all": 9653,
-  "streak_current": 1,
+  "contributions_year": 7177,
+  "contributions_all": 10150,
+  "commits_all": 9822,
+  "streak_current": 2,
   "streak_longest": 24,
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
