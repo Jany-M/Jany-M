@@ -2,17 +2,17 @@
   {
     "name": null,
     "private": true,
-    "count": 3680
+    "count": 3723
   },
   {
     "name": null,
     "private": true,
-    "count": 2487
+    "count": 2540
   },
   {
     "name": null,
     "private": true,
-    "count": 226
+    "count": 249
   },
   {
     "name": "Jany-M/agent-spaghetti",
@@ -40,6 +40,11 @@
     "count": 57
   },
   {
+    "name": null,
+    "private": true,
+    "count": 53
+  },
+  {
     "name": "Jany-M/repo-visualizer",
     "private": false,
     "count": 52
@@ -47,12 +52,7 @@
   {
     "name": null,
     "private": true,
-    "count": 52
-  },
-  {
-    "name": null,
-    "private": true,
-    "count": 46
+    "count": 48
   },
   {
     "name": "Jany-M/parla",
@@ -131,6 +131,11 @@
   },
   {
     "name": "Patcherly-Official/php-connector",
+    "private": false,
+    "count": 1
+  },
+  {
+    "name": "hostman-cloud/mcp-server",
     "private": false,
     "count": 1
   },

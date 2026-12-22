@@ -1,11 +1,11 @@
 {
   "created_at": "2013-05-07T14:11:45Z",
   "followers": 28,
-  "prs": 159,
-  "prs_merged": 136,
+  "prs": 162,
+  "prs_merged": 138,
   "stars": 61,
   "forks": 9,
-  "repo_count": 63,
+  "repo_count": 64,
   "repo_stars": {
     "wp-imager": 11,
     "wp-starter": 2,
@@ -29,10 +29,10 @@
     "parla": 2
   },
   "languages": {
-    "JavaScript": 16728,
+    "JavaScript": 16725,
     "TypeScript": 13315,
-    "PHP": 11266,
-    "Python": 9900,
+    "PHP": 11257,
+    "Python": 9908,
     "Dart": 4447,
     "Jupyter Notebook": 3920,
     "PowerShell": 1349,
@@ -58,10 +58,10 @@
     "Mako": 25
   },
   "year": 2026,
-  "contributions_year": 7185,
-  "contributions_all": 10158,
-  "commits_all": 9830,
-  "streak_current": 0,
+  "contributions_year": 7321,
+  "contributions_all": 10294,
+  "commits_all": 9962,
+  "streak_current": 7,
   "streak_longest": 24,
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
