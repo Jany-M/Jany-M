@@ -2,7 +2,7 @@
   {
     "name": null,
     "private": true,
-    "count": 3723
+    "count": 3719
   },
   {
     "name": null,
@@ -15,14 +15,14 @@
     "count": 249
   },
   {
+    "name": null,
+    "private": true,
+    "count": 145
+  },
+  {
     "name": "Jany-M/agent-spaghetti",
     "private": false,
     "count": 131
-  },
-  {
-    "name": null,
-    "private": true,
-    "count": 123
   },
   {
     "name": null,
@@ -75,14 +75,14 @@
     "count": 26
   },
   {
-    "name": null,
-    "private": true,
+    "name": "Jany-M/airflow-simulator",
+    "private": false,
     "count": 24
   },
   {
-    "name": "Jany-M/airflow-simulator",
-    "private": false,
-    "count": 23
+    "name": null,
+    "private": true,
+    "count": 24
   },
   {
     "name": "Jany-M/mempalace-cloud-sync",
@@ -125,12 +125,12 @@
     "count": 2
   },
   {
-    "name": "Patcherly-Official/patcherly-mcp-plugins",
+    "name": "Patcherly-Official/php-connector",
     "private": false,
     "count": 1
   },
   {
-    "name": "Patcherly-Official/php-connector",
+    "name": "Patcherly-Official/patcherly-mcp-plugins",
     "private": false,
     "count": 1
   },
