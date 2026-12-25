@@ -2,7 +2,7 @@
   {
     "name": null,
     "private": true,
-    "count": 3694
+    "count": 3693
   },
   {
     "name": null,
@@ -17,7 +17,7 @@
   {
     "name": null,
     "private": true,
-    "count": 146
+    "count": 153
   },
   {
     "name": "Jany-M/agent-spaghetti",
@@ -60,11 +60,6 @@
     "count": 46
   },
   {
-    "name": "Jany-M/discord-github-bot",
-    "private": false,
-    "count": 37
-  },
-  {
     "name": null,
     "private": true,
     "count": 36
@@ -83,6 +78,11 @@
     "name": null,
     "private": true,
     "count": 24
+  },
+  {
+    "name": "Jany-M/discord-github-bot",
+    "private": false,
+    "count": 21
   },
   {
     "name": "Jany-M/mempalace-cloud-sync",
