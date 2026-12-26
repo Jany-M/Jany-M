@@ -2,7 +2,7 @@
   {
     "name": null,
     "private": true,
-    "count": 3693
+    "count": 3689
   },
   {
     "name": null,
@@ -80,11 +80,6 @@
     "count": 24
   },
   {
-    "name": "Jany-M/discord-github-bot",
-    "private": false,
-    "count": 21
-  },
-  {
     "name": "Jany-M/mempalace-cloud-sync",
     "private": false,
     "count": 21
@@ -93,6 +88,11 @@
     "name": "Jany-M/Jany-M",
     "private": false,
     "count": 17
+  },
+  {
+    "name": "Jany-M/discord-github-bot",
+    "private": false,
+    "count": 16
   },
   {
     "name": null,
