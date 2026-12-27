@@ -1,11 +1,11 @@
 <p align="center">
 <img src="./assets/header.svg?v=e1e8540e" width="100%" align="top" alt="Jany Martelli — computer scientist, software engineer and tech professor. Building systems since 2009 at Shambix. Open source enthusiast.">
 <a href="https://www.linkedin.com/in/janymartelli"><img src="./assets/links/linkedin.svg?v=57872572" width="50%" align="top" alt="LinkedIn"></a><a href="https://www.shambix.com"><img src="./assets/links/shambix.svg?v=4837738c" width="50%" align="top" alt="Shambix"></a>
-<img src="./assets/stats.svg?v=144b0224" width="100%" align="top" alt="Stats: 61 total stars; 7352 contributions in 2026, 10325 all time; 162 pull requests (138 merged); current streak 0 days, longest 24 days; 28 followers; 9 forks; member since 2013. Top languages: JavaScript, TypeScript, PHP, Python, Dart.">
-<img src="./assets/contribution-city.svg?v=6b3c898f" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 7,463 contributions, busiest day July 11 with 177.">
+<img src="./assets/stats.svg?v=398db278" width="100%" align="top" alt="Stats: 62 total stars; 7512 contributions in 2026, 10485 all time; 167 pull requests (143 merged); current streak 2 days, longest 24 days; 28 followers; 9 forks; member since 2013. Top languages: JavaScript, TypeScript, PHP, Python, Dart.">
+<img src="./assets/contribution-city.svg?v=46f8a50b" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 7,512 contributions, busiest day July 11 with 177.">
 <img src="./assets/projects.svg?v=634228ec" width="100%" align="top" alt="Projects">
 <a href="https://github.com/Patcherly"><img src="./assets/card-patcherly.svg?v=61b953f0" width="50%" align="top" alt="Patcherly"></a><a href="https://github.com/Jany-M/repo-visualizer"><img src="./assets/card-repo-visualizer.svg?v=59dcfeca" width="50%" align="top" alt="repo-visualizer"></a>
-<a href="https://github.com/Jany-M/airflow-simulator"><img src="./assets/card-airflow-simulator.svg?v=4a6e576b" width="50%" align="top" alt="airflow-simulator"></a><a href="https://github.com/Jany-M/parla"><img src="./assets/card-parla.svg?v=c3031a43" width="50%" align="top" alt="parla"></a>
+<a href="https://github.com/Jany-M/airflow-simulator"><img src="./assets/card-airflow-simulator.svg?v=094cfd8c" width="50%" align="top" alt="airflow-simulator"></a><a href="https://github.com/Jany-M/parla"><img src="./assets/card-parla.svg?v=c3031a43" width="50%" align="top" alt="parla"></a>
 <a href="https://github.com/Jany-M?tab=repositories"><img src="./assets/card-more.svg?v=c4e885af" width="100%" align="top" alt="More on GitHub"></a>
 <img src="./assets/stack.svg?v=194a4218" width="100%" align="top" alt="Tech stack">
 <img src="./assets/writing.svg?v=8a418564" width="100%" align="top" alt="Writing: latest articles on the Shambix blog">
