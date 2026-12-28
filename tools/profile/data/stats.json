@@ -29,16 +29,16 @@
     "parla": 2
   },
   "languages": {
-    "JavaScript": 16779,
-    "TypeScript": 13459,
-    "PHP": 11341,
-    "Python": 10084,
+    "JavaScript": 16776,
+    "TypeScript": 13463,
+    "PHP": 11340,
+    "Python": 10092,
     "Dart": 4447,
     "Jupyter Notebook": 3920,
     "PowerShell": 1349,
     "Java": 1250,
     "Objective-C": 927,
-    "Rust": 580,
+    "Rust": 587,
     "Blade": 547,
     "C++": 542,
     "C": 410,
@@ -58,10 +58,10 @@
     "Mako": 25
   },
   "year": 2026,
-  "contributions_year": 7512,
-  "contributions_all": 10485,
-  "commits_all": 10148,
+  "contributions_year": 7519,
+  "contributions_all": 10492,
+  "commits_all": 10155,
   "streak_current": 2,
   "streak_longest": 24,
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }

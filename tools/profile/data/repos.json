@@ -17,12 +17,12 @@
   {
     "name": null,
     "private": true,
-    "count": 153
+    "count": 155
   },
   {
     "name": "Jany-M/agent-spaghetti",
     "private": false,
-    "count": 135
+    "count": 137
   },
   {
     "name": null,
@@ -57,7 +57,7 @@
   {
     "name": "Jany-M/parla",
     "private": false,
-    "count": 46
+    "count": 48
   },
   {
     "name": null,
@@ -82,7 +82,7 @@
   {
     "name": "Jany-M/mempalace-cloud-sync",
     "private": false,
-    "count": 21
+    "count": 22
   },
   {
     "name": "Jany-M/Jany-M",
@@ -125,12 +125,12 @@
     "count": 2
   },
   {
-    "name": "Patcherly-Official/php-connector",
+    "name": "Patcherly-Official/patcherly-mcp-plugins",
     "private": false,
     "count": 1
   },
   {
-    "name": "Patcherly-Official/patcherly-mcp-plugins",
+    "name": "Patcherly-Official/php-connector",
     "private": false,
     "count": 1
   },
